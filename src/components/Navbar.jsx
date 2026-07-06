@@ -41,7 +41,7 @@ export default function Navbar({ darkMode, onToggleTheme }) {
             <FiBookOpen size={24} />
           </span>
           <span className="text-xl font-extrabold text-slate-950 dark:text-white">
-            LearnSphere
+            ilbax courses
           </span>
         </NavLink>
 

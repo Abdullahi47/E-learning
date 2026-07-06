@@ -10,7 +10,7 @@ export default function Footer() {
             <span className="grid h-11 w-11 place-items-center rounded-lg bg-primary text-white">
               <FiBookOpen size={24} />
             </span>
-            <span className="text-xl font-extrabold text-white">LearnSphere</span>
+            <span className="text-xl font-extrabold text-white">Ilbax courses</span>
           </div>
           <p className="mt-4 text-sm leading-7 text-slate-400">
             Career-focused online learning for students, creators, and professionals who want practical skills.
